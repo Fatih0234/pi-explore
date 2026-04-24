@@ -44,13 +44,13 @@ When you're stuck on a hard problem or want to see a question from every angle, 
 Global install:
 
 ```bash
-pi install git:github.com/<your-username>/pi-explore
+pi install git:github.com/Fatih0234/pi-explore
 ```
 
 Project-local install:
 
 ```bash
-pi install -l git:github.com/<your-username>/pi-explore
+pi install -l git:github.com/Fatih0234/pi-explore
 ```
 
 pi will clone the repo, install dependencies, and load the extension from the `pi` manifest in `package.json`.
@@ -58,13 +58,13 @@ pi will clone the repo, install dependencies, and load the extension from the `p
 ### Pin to a release
 
 ```bash
-pi install git:github.com/<your-username>/pi-explore@v1.0.0
+pi install git:github.com/Fatih0234/pi-explore@v1.0.0
 ```
 
 ### Local development / manual install
 
 ```bash
-git clone https://github.com/<your-username>/pi-explore.git
+git clone https://github.com/Fatih0234/pi-explore.git
 cd pi-explore
 bun install
 ```
