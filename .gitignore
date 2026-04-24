@@ -1,0 +1,11 @@
+node_modules/
+*.log
+.DS_Store
+*.lockb
+.pnpm-debug.log*
+.pnpm-store/
+dist/
+build/
+
+# Local pi development config
+.pi/

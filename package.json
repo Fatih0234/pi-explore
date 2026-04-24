@@ -1,0 +1,30 @@
+{
+  "name": "pi-explore",
+  "version": "1.0.0",
+  "description": "A pi extension for parallel multi-model exploration with headless agents and Ghostty grid visualization",
+  "main": "src/index.ts",
+  "pi": {
+    "entry": "src/index.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "pi",
+    "pi-extension",
+    "ai",
+    "multi-model",
+    "exploration",
+    "ghostty",
+    "macos"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@mariozechner/pi-coding-agent": "latest",
+    "typescript": "^5.0.0"
+  },
+  "dependencies": {
+    "@sinclair/typebox": "^0.34.0"
+  }
+}
